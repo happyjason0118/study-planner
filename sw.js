@@ -1,4 +1,4 @@
-var V = 'planner-v2-78';
+var V = 'planner-v2-87';
 var SHELL = ['./GmarketSans.woff2', './CookieRun_Bold.otf', './Pretendard.woff2', './', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(V).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
